@@ -1,0 +1,9 @@
+{
+  "name": "find-skills",
+  "version": "1.0.0",
+  "description": "探索和发现 Claude Code Skills 的入口工具，从海量 Skills 中精准筛选适合的工具",
+  "author": "Anthropic",
+  "triggers": ["/find-skills", "找 skill", "搜索 skill", "发现 skill"],
+  "categories": ["productivity", "discovery"],
+  "install_count": "251.5K"
+}
